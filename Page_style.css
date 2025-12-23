@@ -1,0 +1,248 @@
+/* =====================================================
+   HELPINGHANDS GLOBAL – DEFAULT GLOBAL STYLES
+   Inspired by SSP Pakistan Layout & NGO UI Standards
+   ===================================================== */
+
+/* ---------- ROOT VARIABLES ---------- */
+:root {
+    --primary-color: #1f4da8;
+    --secondary-color: #00a65a;
+    --dark-color: #222;
+    --light-bg: #f4f7fb;
+    --text-color: #555;
+    --white: #ffffff;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* ---------- GLOBAL RESET ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ---------- BODY ---------- */
+body {
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    background-color: var(--light-bg);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* ---------- COMMON CONTAINER ---------- */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* ---------- HEADER (COMMON FOR ALL MODULES) ---------- */
+.main-header {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 20px 0;
+}
+
+.main-header h1 {
+    text-align: center;
+    font-size: 32px;
+}
+
+.main-header p {
+    text-align: center;
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+/* ---------- NAVBAR ---------- */
+.navbar {
+    background-color: var(--white);
+    box-shadow: var(--shadow);
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.navbar li {
+    margin: 10px 15px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: var(--dark-color);
+    font-weight: 600;
+}
+
+.navbar a:hover {
+    color: var(--primary-color);
+}
+
+/* ---------- SECTION ---------- */
+.section {
+    padding: 50px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    color: var(--primary-color);
+    font-size: 28px;
+}
+
+.section-title p {
+    font-size: 16px;
+}
+
+/* ---------- CARD (USED IN ALL MODULES) ---------- */
+.card {
+    background-color: var(--white);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    margin-bottom: 30px;
+}
+
+.card h3 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+/* ---------- BUTTONS ---------- */
+.btn {
+    display: inline-block;
+    padding: 12px 18px;
+    border-radius: 6px;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.btn-primary:hover {
+    background-color: #163d86;
+}
+
+.btn-success {
+    background-color: var(--secondary-color);
+    color: var(--white);
+}
+
+.btn-success:hover {
+    background-color: #008d4c;
+}
+
+/* ---------- FORM ELEMENTS ---------- */
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+label {
+    font-weight: 600;
+    margin-top: 15px;
+    display: block;
+}
+
+/* ---------- IMAGE ---------- */
+img {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+/* ---------- FOOTER ---------- */
+.footer {
+    background-color: #111;
+    color: #ccc;
+    text-align: center;
+    padding: 25px 10px;
+    margin-top: 50px;
+}
+
+.footer p {
+    font-size: 14px;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 768px) {
+    .navbar ul {
+        flex-direction: row;
+    }
+
+    .main-header h1 {
+        font-size: 26px;
+    }
+
+    .section {
+        padding: 30px 0;
+    }
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 40px;
+    background: white;
+}
+
+.admin-table th, .admin-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+.admin-table th {
+    background-color: #2c7be5;
+    color: white;
+}
+
+.status-pending {
+    color: orange;
+    font-weight: bold;
+}
+
+.status-approved {
+    color: green;
+    font-weight: bold;
+}
+
+.status-disapproved {
+    color: red;
+    font-weight: bold;
+}
+
+.approve-btn {
+    background-color: #00a65a;
+    padding: 6px 10px;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.disapprove-btn {
+    background-color: #d9534f;
+    padding: 6px 10px;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HelpingHands Global | Register Events</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- GLOBAL CSS -->
+    <link rel="stylesheet" href="Page_style.css">
+        <!-- FONT AWESOME ICONS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+    <style>
+        /* Additional styles for event cards */
+        .event-card {
+            background-color: var(--white);
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: var(--shadow);
+        }
+
+        .event-card h3 {
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+
+        .event-card p {
+            color: var(--text-color);
+            margin-bottom: 8px;
+        }
+
+        .event-card small {
+            color: #888;
+        }
+
+        #eventList {
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="main-header">
+    <div class="container">
+        <h1>Register for Social Work Events</h1>
+        <p>Engage in community initiatives and make an impact</p>
+    </div>
+</header>
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+    <ul>
+        <li><a href="home.html"><i class="fa fa-home"></i> Home</a></li>
+        <li><a href="projects.html"><i class="fa fa-folder-open"></i> Projects</a></li>
+        <li><a href="publications.html"><i class="fa fa-book"></i> Publications</a></li>
+        <li><a href="donations.html"><i class="fa fa-hand-holding-heart"></i> Donation</a></li>
+        <li><a href="events.html"><i class="fa fa-calendar-check"></i> Events</a></li>
+        <li><a href="contact.html"><i class="fa fa-envelope"></i> Contact Us</a></li>
+        <li><a href="admin.html"><i class="fa fa-user-shield"></i> Admin Login</a></li>
+    </ul>
+</nav>
+
+<!-- REGISTER EVENT SECTION -->
+<section class="section">
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Event Registration Form</h2>
+            <p>Fill the details below to participate in upcoming social work events</p>
+        </div>
+
+        <div class="card">
+            <form id="eventForm">
+
+                <label>Event Name</label>
+                <select id="eventName">
+                    <option value="">-- Select Event --</option>
+                    <option>Community Cleanup</option>
+                    <option>Health Camp</option>
+                    <option>Education Drive</option>
+                    <option>Women Empowerment Workshop</option>
+                    <option>Youth Leadership Seminar</option>
+                </select>
+
+                <label>Organizer / NGO</label>
+                <input type="text" id="organizer">
+
+                <label>Event Date</label>
+                <input type="date" id="eventDate">
+
+                <label>Location</label>
+                <input type="text" id="location">
+
+                <label>Detailed Description</label>
+                <textarea id="description"></textarea>
+
+                <label>Your Name</label>
+                <input type="text" id="userName">
+
+                <label>Contact</label>
+                <input type="text" id="userContact">
+
+                <label>Email</label>
+                <input type="email" id="userEmail">
+
+                <button type="button" class="btn btn-primary" onclick="registerEvent()">Register Event</button>
+                <p id="eventMsg" style="margin-top:10px;"></p>
+
+            </form>
+        </div>
+
+        <!-- EVENT LIST DISPLAY -->
+        <div id="eventList"></div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>© 2025 HelpingHands Global. All Rights Reserved.</p>
+</footer>
+
+<script src="main.js"></script>
+
+
+</body>
+</html>

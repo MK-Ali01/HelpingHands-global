@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HelpingHands Global | Admin Login</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- GLOBAL CSS -->
+    <link rel="stylesheet" href="Page_style.css">
+
+    <!-- FONT AWESOME ICONS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        th, td {
+            padding: 10px;
+            border: 1px solid #ccc;
+            text-align: left;
+        }
+        th {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        .approve-btn {
+            padding: 5px 10px;
+            background-color: var(--secondary-color);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .approve-btn.approved {
+            background-color: gray;
+            cursor: default;
+        }
+    </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="main-header">
+    <div class="container">
+        <h1>Admin Login</h1>
+        <p>Manage all project, donation, events, publications, and contact data</p>
+    </div>
+</header>
+
+<!-- NAVIGATION WITH ICONS -->
+<nav class="navbar">
+    <ul>
+        <li><a href="home.html"><i class="fa fa-home"></i> Home</a></li>
+        <li><a href="projects.html"><i class="fa fa-folder-open"></i> Projects</a></li>
+        <li><a href="publications.html"><i class="fa fa-book"></i> Publications</a></li>
+        <li><a href="donations.html"><i class="fa fa-hand-holding-heart"></i> Donation</a></li>
+        <li><a href="events.html"><i class="fa fa-calendar-check"></i> Events</a></li>
+        <li><a href="contact.html"><i class="fa fa-envelope"></i> Contact Us</a></li>
+        <li><a href="admin.html"><i class="fa fa-user-shield"></i> Admin Login</a></li>
+    </ul>
+</nav>
+
+<section class="section">
+    <div class="container">
+        <!-- LOGIN FORM -->
+        <div class="card">
+            <label>Username</label>
+            <input type="text" id="adminUser">
+
+            <label>Password</label>
+            <input type="password" id="adminPass">
+
+            <button type="button" class="btn btn-primary" onclick="adminLogin()">Login</button>
+            <p id="adminMsg" style="margin-top:10px;"></p>
+        </div>
+
+        <!-- ADMIN DASHBOARD -->
+        <div id="adminDashboard" style="display:none; margin-top:30px;">
+            <h2>Admin Dashboard</h2>
+            
+            <!-- PROJECTS TABLE -->
+            <div id="projectsSection">
+                <h3>Projects</h3>
+                <table id="projectsTable">
+                    <thead>
+                        <tr>
+                            <th>Title</th>
+                            <th>Description</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+
+            <!-- DONATIONS TABLE -->
+            <div id="donationsSection">
+                <h3>Donations</h3>
+                <table id="donationsTable">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Amount</th>
+                            <th>Project</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+
+            <!-- EVENTS TABLE -->
+            <div id="eventsSection">
+                <h3>Events</h3>
+                <table id="eventsTable">
+                    <thead>
+                        <tr>
+                            <th>Event Name</th>
+                            <th>Date</th>
+                            <th>Organizer</th>
+                            <th>Location</th>
+                            <th>Registered By</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+
+            <!-- PUBLICATIONS TABLE -->
+            <div id="publicationsSection">
+                <h3>Publications</h3>
+                <table id="publicationsTable">
+                    <thead>
+                        <tr>
+                            <th>Title</th>
+                            <th>Description</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+
+            <!-- CONTACT MESSAGES TABLE -->
+            <div id="contactsSection">
+                <h3>Contact Messages</h3>
+                <table id="contactsTable">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Subject</th>
+                            <th>Message</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer class="footer">
+    <p>© 2025 HelpingHands Global. All Rights Reserved.</p>
+</footer>
+
+<script src="main.js"></script>
